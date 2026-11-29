@@ -58,14 +58,6 @@ DLL внедряется в процесс клиента `GS.exe` и через
 - Пока F7 включён, игровые телепорты не работают.
 - При перезапуске клиента заново запустите `NOCLIP_ACTIVATE.bat`
 
-## Отличия от сборки для CBT 1.3
-- Клиент называется `GS.exe` (в CBT 1.3 — `Genshin.exe`).
-- `MoleMole.BaseActor.TryTransmitPlayer` в 1.0 принимает 6 аргументов
-  (в 1.3 — 8), а `RequestTransmitInternal` и `TransmitPlayerInternal`
-  в 1.0 отсутствуют, поэтому патчатся только найденные методы.
-- Низкоуровневые хуки клавиатуры и мыши в 1.0 приходится ставить с
-  `hMod` = EXE: вариант с `hMod` = DLL падает с `ERROR_MOD_NOT_FOUND`.
-
 ## Описание работы от нейронки
 
 [HOW_IT_WORK.md](HOW_IT_WORK.md)
@@ -136,14 +128,6 @@ mod falls back to `%TEMP%\opencode\noclip.log`.
   at the nearest point in a valid area.
 - While F7 is on, in-game teleports do not work.
 - After restarting the client, run `NOCLIP_ACTIVATE.bat` again.
-
-## Differences from the CBT 1.3 build
-- The client is `GS.exe` (CBT 1.3 uses `Genshin.exe`).
-- `MoleMole.BaseActor.TryTransmitPlayer` takes 6 arguments in 1.0 (8 in 1.3),
-  and `RequestTransmitInternal` / `TransmitPlayerInternal` do not exist in
-  1.0, so only the methods that are found are patched.
-- Low-level keyboard and mouse hooks have to be installed with `hMod` = the
-  EXE in 1.0: the `hMod` = DLL variant fails with `ERROR_MOD_NOT_FOUND`.
 
 ## A job description from the AI
 
