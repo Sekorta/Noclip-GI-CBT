@@ -1,0 +1,28 @@
+# build artifacts
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.idb
+*.res
+*.tlog
+
+# python bytecode
+__pycache__/
+*.py[cod]
+
+# runtime state and logs (machine specific)
+*.log
+CBT*/state.json
+CBT*/rescue.json
+
+# visual studio
+.vs/
+*.user
+*.suo
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
