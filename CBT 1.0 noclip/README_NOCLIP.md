@@ -49,8 +49,7 @@ DLL внедряется в процесс клиента `GS.exe` и через
 | `rescue.json` | сохранённая «безопасная точка» для `rescue.py back` |
 
 ## Логи
-`mod\noclip.log` — рядом с `noclip_mod.dll`. Если папка недоступна для записи,
-мод возвращается к `%TEMP%\opencode\noclip.log`.
+`mod\noclip.log` — рядом с `noclip_mod.dll`.
 
 ## Нюансы
 - Кастомные спринты за границей не работают, сразу пытается тепнуть обратно.
@@ -119,8 +118,7 @@ after the key press.
 | `rescue.json` | saved "safe point" for `rescue.py back` |
 
 ## Logs
-`mod\noclip.log` — next to `noclip_mod.dll`. If that folder is not writable the
-mod falls back to `%TEMP%\opencode\noclip.log`.
+`mod\noclip.log` — next to `noclip_mod.dll`.
 
 ## Notes
 - Custom sprints abroad don’t work — it immediately tries to teleport back.
