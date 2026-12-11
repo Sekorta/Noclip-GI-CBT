@@ -1,4 +1,4 @@
-# Noclip для Genshin Impact CBT
+# Noclip для Genshin Impact CBT 1.3
 
 DLL внедряется в процесс клиента `Genshin.exe` и через IL2CPP-хук
 главного потока отключает у персонажа физику, после чего двигает его вручную.

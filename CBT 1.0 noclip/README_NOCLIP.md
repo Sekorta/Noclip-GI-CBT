@@ -1,6 +1,6 @@
-# Noclip для Genshin Impact CBT 1.0
+# Noclip для Genshin Impact CBT 1
 
-DLL внедряется в процесс клиента `GS.exe` и через IL2CPP-хук
+DLL внедряется в процесс клиента `Genshin.exe` и через IL2CPP-хук
 главного потока отключает у персонажа физику, после чего двигает его вручную.
 
 ## Управление
@@ -49,7 +49,7 @@ DLL внедряется в процесс клиента `GS.exe` и через
 | `rescue.json` | сохранённая «безопасная точка» для `rescue.py back` |
 
 ## Логи
-`mod\noclip.log` — рядом с `noclip_mod.dll`.
+`mod\noclip.log` — рядом с `noclip_mod.dll`. 
 
 ## Нюансы
 - Кастомные спринты за границей не работают, сразу пытается тепнуть обратно.
@@ -63,9 +63,9 @@ DLL внедряется в процесс клиента `GS.exe` и через
 
 ---
 
-# English — Noclip for Genshin Impact CBT 1.0
+# English — Noclip for Genshin Impact CBT
 
-The DLL is injected into the game client process `GS.exe` and, through an
+The DLL is injected into the game client process `Genshin.exe` and, through an
 IL2CPP hook on the main thread, disables the avatar's physics and then moves it
 manually.
 
