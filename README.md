@@ -9,6 +9,7 @@
 | Сборка | Папка | Документация |
 |---|---|---|
 | CBT 1.0 | [`CBT 1.0 noclip`](CBT%201.0%20noclip/) | [`README_NOCLIP.md`](CBT%201.0%20noclip/README_NOCLIP.md) |
+| CBT 1.1 | [`CBT 1.1 noclip`](CBT%201.1%20noclip/) | [`README_NOCLIP.md`](CBT%201.1%20noclip/README_NOCLIP.md) |
 | CBT 1.3 | [`CBT 1.3 noclip`](CBT%201.3%20noclip/) | [`README_NOCLIP.md`](CBT%201.3%20noclip/README_NOCLIP.md) |
 | CBT2-0.7.0 | [`CBT2-0.7.0 noclip`](CBT2-0.7.0%20noclip/) | [`README_NOCLIP.md`](CBT2-0.7.0%20noclip/README_NOCLIP.md) |
 | CBT2-0.7.1 | [`CBT2-0.7.1 noclip`](CBT2-0.7.1%20noclip/) | [`README_NOCLIP.md`](CBT2-0.7.1%20noclip/README_NOCLIP.md) |
